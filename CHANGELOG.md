@@ -4,6 +4,24 @@ Todas as mudanças notáveis deste projeto são documentadas aqui.
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
 e o versionamento segue [Semântica de Versão](https://semver.org/lang/pt-BR/).
 
+## [Não lançado]
+
+### Documentação
+
+- **Decisões de arquitetura importadas para o repositório** em `docs/adr/`:
+  os 13 ADRs aceitos da fundação da era 2.x (licença AGPL a partir da 2.0.0,
+  núcleo Rust nativo, WASM sempre presente, Tauri 2, FFmpeg, acessibilidade
+  arquitetural, legado Python congelado, modelo de cenas e fontes, controle
+  por voz, persistência SQLite, SemVer, prioridade de plataformas e
+  preservação integral dos recursos do 1.0), junto com `docs/ARQUITETURA.md`,
+  `docs/ACESSIBILIDADE.md` e o roadmap em `docs/versoes.md`.
+- **ADR-014 — distribuição da linha 1.x:** decisão de criar a versão
+  intermediária **1.1.0, de acesso**, entre a 1.0 e a 2.0, publicando os
+  arquivos estáticos no GitHub Pages e completando o PWA instalável, sem
+  mudar motor, limiares, idiomas ou voz, e mantendo a privacidade 100% local.
+  A implementação da 1.1.0 ainda não entrou; esta entrada registra só a
+  documentação e a decisão.
+
 ## [1.0.0] — 2026
 
 Primeira versão estável do Audivise como projeto pessoal e não acadêmico
