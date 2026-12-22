@@ -30,7 +30,8 @@
     "about": "Tentang Audivise",
     "settings": "Bahasa dan Suara",
     "close": "Tutup",
-    "ok": "Mengerti"
+    "ok": "Mengerti",
+    "install": "Pasang Audivise di perangkat ini"
   },
   "aria": {
     "start": "Memulai atau menghentikan asisten pembingkaian",

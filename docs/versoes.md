@@ -45,7 +45,7 @@ Regras deste roadmap:
 
 ---
 
-## Versão intermediária 1.1.0 — Acesso (prevista, linha 1.x)
+## Versão intermediária 1.1.0 — Acesso (linha 1.x, em implementação)
 
 Entre a 1.0 e a era 2.x entra uma única versão intermediária, com um único
 foco: resolver a instalação e o acesso, sem mudar o comportamento do

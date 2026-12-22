@@ -4,7 +4,26 @@ Todas as mudanças notáveis deste projeto são documentadas aqui.
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
 e o versionamento segue [Semântica de Versão](https://semver.org/lang/pt-BR/).
 
-## [Não lançado]
+## [1.1.0] — 2026-12-21
+
+Versão intermediária de acesso entre a 1.0 e a era 2.x, decidida no
+ADR-014: muda como a pessoa chega ao assistente, sem mudar motor, limiares,
+idiomas ou voz.
+
+### Adicionado
+
+- **Uso pelo link, sem instalar nada:** workflow de publicação no GitHub
+  Pages, gratuito e com HTTPS, montando só os arquivos do aplicativo.
+  Endereço: https://eliezer-tavares.github.io/audivise/
+- **PWA instalável completo:** botão Instalar o Audivise neste aparelho,
+  que aparece só quando o navegador oferece a instalação, com anúncio para
+  leitor de telas, nos 27 idiomas. Depois de instalado, uso offline pelo
+  ícone na tela inicial.
+- **Guia de uso acessível** em `docs/GUIA-DE-USO.md`, em texto simples, do
+  link ao primeiro enquadramento, incluindo instalação por plataforma e a
+  explicação de privacidade em linguagem clara.
+- O service worker passou a guardar também o `frases.js`, que faltava na
+  lista de arquivos offline.
 
 ### Documentação
 
@@ -19,8 +38,6 @@ e o versionamento segue [Semântica de Versão](https://semver.org/lang/pt-BR/).
   intermediária **1.1.0, de acesso**, entre a 1.0 e a 2.0, publicando os
   arquivos estáticos no GitHub Pages e completando o PWA instalável, sem
   mudar motor, limiares, idiomas ou voz, e mantendo a privacidade 100% local.
-  A implementação da 1.1.0 ainda não entrou; esta entrada registra só a
-  documentação e a decisão.
 
 ## [1.0.0] — 2026
 

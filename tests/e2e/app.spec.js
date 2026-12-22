@@ -41,18 +41,18 @@ const CASOS_PI_V = [
 ];
 
 test.describe('motor Rust/WebAssembly no navegador', () => {
-    test('carrega o motor e mostra a versão 1.0.0', async ({ page }) => {
+    test('carrega o motor e mostra a versão 1.1.0', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0', {
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0', {
             timeout: 15_000,
         });
         const versao = await page.evaluate(() => globalThis.__AUDIVISE_TESTE__.versao());
-        expect(versao).toBe('1.0.0');
+        expect(versao).toBe('1.1.0');
     });
 
     test('info_motor expõe os limiares oficiais do PI-V', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         const info = await page.evaluate(() => globalThis.__AUDIVISE_TESTE__.info());
         expect(info.limiares).toEqual({
             x_esquerdo: 0.4, x_direito: 0.6,
@@ -65,7 +65,7 @@ test.describe('motor Rust/WebAssembly no navegador', () => {
     for (const caso of CASOS_PI_V) {
         test(`PI-V: ${caso.nome}`, async ({ page }) => {
             await page.goto('/');
-            await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+            await expect(page.locator('#engineStatus')).toContainText('1.1.0');
             const data = await page.evaluate(([x, y, w, h]) =>
                 globalThis.__AUDIVISE_TESTE__.analisar(x, y, w, h),
             [caso.x, caso.y, caso.w, caso.h]);
@@ -81,7 +81,7 @@ test.describe('motor Rust/WebAssembly no navegador', () => {
 
     test('pipeline completo: foto de rosto → MediaPipe → motor', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         const detections = await page.evaluate(async (url) => {
             const resultados = await globalThis.__AUDIVISE_TESTE__
                 .detectarEmImagem(url);
@@ -135,7 +135,7 @@ test.describe('interface e acessibilidade básica', () => {
 
     test('Iniciar Assistente com câmera falsa anuncia "Câmera ligada"', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         await page.getByRole('button', { name: /Iniciar Assistente/ }).click();
         await expect(page.locator('#statusText')).toContainText('Câmera ligada');
         // O botão alterna para "Parar Assistente"

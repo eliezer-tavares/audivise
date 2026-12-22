@@ -30,7 +30,8 @@
     "about": "关于 Audivise",
     "settings": "语言与语音",
     "close": "关闭",
-    "ok": "知道了"
+    "ok": "知道了",
+    "install": "在此设备上安装 Audivise"
   },
   "aria": {
     "start": "启动或停止取景助手",

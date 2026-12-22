@@ -30,7 +30,8 @@
     "about": "Informazioni su Audivise",
     "settings": "Lingua e Voce",
     "close": "Chiudi",
-    "ok": "Ho capito"
+    "ok": "Ho capito",
+    "install": "Installa Audivise su questo dispositivo"
   },
   "aria": {
     "start": "Avvia o interrompi l'assistente di inquadratura",

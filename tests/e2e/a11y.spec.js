@@ -44,14 +44,14 @@ function resumo(violacoes) {
 test.describe('acessibilidade (axe-core)', () => {
     test('página inicial em pt-BR sem violações graves', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         const { graves, total } = await escanear(page);
         expect(graves, resumo(graves) || `violations: ${total.length}`).toEqual([]);
     });
 
     test('página inicial em inglês sem violações graves', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         await page.evaluate(() =>
             globalThis.__AUDIVISE_TESTE__.definirIdiomaInterface('en-US'));
         const { graves } = await escanear(page);
@@ -60,7 +60,7 @@ test.describe('acessibilidade (axe-core)', () => {
 
     test('página em árabe (RTL) sem violações graves', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         await page.evaluate(() =>
             globalThis.__AUDIVISE_TESTE__.definirIdiomaInterface('ar-SA'));
         await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
@@ -70,7 +70,7 @@ test.describe('acessibilidade (axe-core)', () => {
 
     test('diálogo de configurações sem violações graves', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         await page.getByRole('button', { name: /Idioma e Voz/ }).click();
         await expect(page.locator('#settingsDialog')).toBeVisible();
         const { graves } = await escanear(page);
@@ -109,7 +109,7 @@ test.describe('acessibilidade (axe-core)', () => {
             };
         });
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         // O aviso aparece no primeiro uso (a lista de vozes é confirmada
         // após ~2,5 s nos navegadores que carregam vozes de forma assíncrona)
         await expect(page.locator('#voiceInstallDialog')).toBeVisible({
@@ -122,14 +122,14 @@ test.describe('acessibilidade (axe-core)', () => {
         await page.locator('#voiceOkBtn').click();
         await expect(page.locator('#voiceInstallDialog')).not.toBeVisible();
         await page.reload();
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         await page.waitForTimeout(3_000);
         await expect(page.locator('#voiceInstallDialog')).not.toBeVisible();
     });
 
     test('contraste dos textos de status atende WCAG AA', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         // axe já cobre contraste na varredura acima; aqui garantimos os
         // estados de cor de erro também serem auditados:
         await page.evaluate(() => {

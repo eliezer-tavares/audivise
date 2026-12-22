@@ -30,7 +30,8 @@
     "about": "À propos d'Audivise",
     "settings": "Langue et voix",
     "close": "Fermer",
-    "ok": "J'ai compris"
+    "ok": "J'ai compris",
+    "install": "Installer Audivise sur cet appareil"
   },
   "aria": {
     "start": "Démarrer ou arrêter l'assistant de cadrage",

@@ -29,7 +29,7 @@ test.describe('internacionalização no app real', () => {
 
         test(`${codigo}: interface traduzida e atribuição correta`, async ({ page }) => {
             await page.goto('/');
-            await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+            await expect(page.locator('#engineStatus')).toContainText('1.1.0');
 
             // Troca o idioma da interface pelo gancho de testes (a troca por
             // <select> é coberta no teste de persistência).
@@ -63,7 +63,7 @@ test.describe('internacionalização no app real', () => {
 
     test('troca pelo seletor em Configurações + persistência após recarregar', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
 
         await page.getByRole('button', { name: /Idioma e Voz/ }).click();
         const dialogo = page.locator('#settingsDialog');
@@ -89,7 +89,7 @@ test.describe('internacionalização no app real', () => {
 
     test('o texto FALADO segue o idioma da voz, não o da interface', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         const enUS = pacote('en-US');
 
         // Interface em português, voz em inglês:

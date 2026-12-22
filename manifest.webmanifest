@@ -2,7 +2,7 @@
     "name": "Audivise",
     "short_name": "Audivise",
     "description": "Assistente de enquadramento facial acessível e 100% local. Arquitetado por Eliezer Tavares de Oliveira.",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "lang": "pt-BR",
     "dir": "auto",
     "start_url": "./index.html",
