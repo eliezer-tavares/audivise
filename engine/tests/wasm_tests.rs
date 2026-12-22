@@ -43,8 +43,8 @@ fn fora_do_centro_produz_codigos_estaveis() {
 
 #[wasm_bindgen_test]
 fn versao_do_motor_e_1_0_0() {
-    assert_eq!(audivise_engine::versao_motor(), "1.0.0");
-    assert!(audivise_engine::info_motor().contains("\"versao\":\"1.0.0\""));
+    assert_eq!(audivise_engine::versao_motor(), "1.1.0");
+    assert!(audivise_engine::info_motor().contains("\"versao\":\"1.1.0\""));
 }
 
 #[wasm_bindgen_test]
