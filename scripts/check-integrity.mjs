@@ -56,7 +56,11 @@ for (const arquivo of varrer(RAIZ)) {
             erro = true;
         }
     }
-    if (PADROES_2.some((re) => re.test(bruto))) {
+    // A documentação de arquitetura em docs/ e o CHANGELOG podem citar a
+    // era 2.x futura (ADR-001 a ADR-014): ali 2.0 é roadmap decidido, não
+    // numeração herdada. Nos arquivos do produto a proibição continua.
+    const podeCitarEra2 = rel.startsWith('docs/') || rel === 'CHANGELOG.md';
+    if (!podeCitarEra2 && PADROES_2.some((re) => re.test(bruto))) {
         console.error(`INTEGRIDADE: "${rel}" menciona a versão 2.0 (a versão é 1.0).`);
         erro = true;
     }

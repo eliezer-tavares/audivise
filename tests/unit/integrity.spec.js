@@ -14,7 +14,10 @@
 //      o verbo em uso legítimo.
 //   3. Todo cabeçalho de copyright presente aponta para o arquiteto.
 //   4. A versão do projeto é 1.0 — nenhum rastro da numeração herdada
-//      da edição acadêmica.
+//      da edição acadêmica nos arquivos do produto. A documentação de
+//      arquitetura em docs/ e o CHANGELOG podem citar a era 2.x futura
+//      (ADR-001 a ADR-014): ali 2.0 é roadmap decidido, não numeração
+//      herdada, e a versão oficial continua travada em 1.0.0 abaixo.
 // Qualquer commit que viole um destes invariantes falha o CI.
 
 import { describe, it, expect } from 'vitest';
@@ -90,9 +93,13 @@ describe('integridade do projeto (atribuição, versão e cabeçalhos)', () => {
             .toEqual([]);
     });
 
-    it('nenhum arquivo traz a versão "2.0" do projeto', () => {
+    it('nenhum arquivo do produto traz a versão "2.0" do projeto', () => {
         const culpados = [];
-        for (const arquivo of ARQUIVOS_VERIFICAVEIS) {
+        const doProduto = ARQUIVOS_VERIFICAVEIS.filter((f) => {
+            const rel = relative(RAIZ, f);
+            return !rel.startsWith('docs/') && rel !== 'CHANGELOG.md';
+        });
+        for (const arquivo of doProduto) {
             const bruto = readFileSync(arquivo, 'utf-8');
             if (PADROES_2.some((re) => re.test(bruto))) {
                 culpados.push(relative(RAIZ, arquivo));
