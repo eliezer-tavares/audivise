@@ -1,4 +1,4 @@
-# Audivise 1.0 — Assistente de Enquadramento 100% Local
+# Audivise 1.1 — Assistente de Enquadramento 100% Local
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![CI](https://github.com/eliezer-tavares/audivise/actions/workflows/ci.yml/badge.svg)](https://github.com/eliezer-tavares/audivise/actions/workflows/ci.yml)
@@ -12,6 +12,20 @@
 > autonomia plena do usuário no seu próprio dispositivo.
 
 **Nota Importante:** O autor deste projeto é **deficiente visual total**.
+
+## Usar agora, sem instalar nada
+
+Abra o link, autorize a câmera e use. Nada de Python, Node ou Termux:
+
+https://eliezer-tavares.github.io/audivise/
+
+Na primeira abertura o navegador baixa os arquivos do aplicativo uma única
+vez; depois disso o Audivise funciona offline e pode ser instalado na tela
+inicial como aplicativo. Nenhuma imagem sai do seu aparelho: a detecção
+facial e o motor de decisão rodam dentro do seu navegador. Passo a passo em
+texto simples, pensado para leitor de telas, no
+[guia de uso](docs/GUIA-DE-USO.md). A decisão está registrada no
+[ADR-014](docs/adr/ADR-014-distribuicao-1-1-pages-pwa.md).
 
 ---
 

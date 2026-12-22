@@ -30,7 +30,8 @@
     "about": "Om Audivise",
     "settings": "Språk och röst",
     "close": "Stäng",
-    "ok": "Uppfattat"
+    "ok": "Uppfattat",
+    "install": "Installera Audivise på den här enheten"
   },
   "aria": {
     "start": "Starta eller stoppa kadreringsassistenten",

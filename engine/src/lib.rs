@@ -63,7 +63,7 @@ fn normalizar(v: f32) -> f32 {
 /// [EN] Engine version, shown in the interface.
 #[wasm_bindgen]
 pub fn versao_motor() -> String {
-    "1.0.0".to_string()
+    "1.1.0".to_string()
 }
 
 /// [PT] Metadados do motor (limiares ativos), em JSON, para a tela de status.
@@ -355,12 +355,12 @@ mod tests {
             );
         }
         assert!(raw.contains("\"motor\":\"Rust/WebAssembly\""));
-        assert!(raw.contains("\"versao\":\"1.0.0\""));
+        assert!(raw.contains("\"versao\":\"1.1.0\""));
     }
 
     #[test]
     fn versao_e_1_0_0() {
-        assert_eq!(versao_motor(), "1.0.0");
+        assert_eq!(versao_motor(), "1.1.0");
     }
 
     #[test]

@@ -21,8 +21,8 @@ Nenhuma imagem, coordenada ou voz sai deste dispositivo.
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Audivise 1.0 — assistente de enquadramento facial acessível, 100% local.">
-    <title>Audivise 1.0</title>
+    <meta name="description" content="Audivise 1.1 — assistente de enquadramento facial acessível, 100% local.">
+    <title>Audivise 1.1</title>
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" href="icons/icon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -70,6 +70,13 @@ Nenhuma imagem, coordenada ou voz sai deste dispositivo.
 
         <button id="settingsBtn" class="secondary" data-i18n="buttons.settings">
             Idioma e Voz
+        </button>
+
+        <!-- Instalação do PWA: só aparece quando o navegador oferece a
+             instalação (beforeinstallprompt). Sem isso, o botão fica
+             oculto e fora da ordem de tabulação. -->
+        <button id="installBtn" class="secondary" data-i18n="buttons.install" hidden>
+            Instalar o Audivise neste aparelho
         </button>
     </main>
 

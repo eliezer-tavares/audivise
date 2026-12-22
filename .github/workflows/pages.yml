@@ -1,0 +1,61 @@
+# ===========================================================================
+# COPYRIGHT (C) 2026 ELIEZER TAVARES DE OLIVEIRA
+# PROJECT / PROJETO: AUDIVISE 1.1 — publicação no GitHub Pages (ADR-014)
+# CONTEXT / CONTEXTO: continuação do Projeto Integrador V (UNIVESP).
+# Arquitetado por Eliezer Tavares de Oliveira. Licença: GPLv3.
+# ===========================================================================
+# Publica SOMENTE os arquivos do aplicativo (HTML, JS, WASM, MediaPipe,
+# idiomas e ícones) como site estático gratuito com HTTPS, para a pessoa
+# abrir um link, autorizar a câmera e usar — sem Python, Node ou Termux.
+# Nenhum código roda em servidor: o Pages só entrega os arquivos uma vez;
+# depois do primeiro carregamento o service worker serve tudo localmente
+# e o uso é offline. Nenhuma imagem sai do dispositivo do usuário.
+
+name: Publicar no GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    name: Montar e publicar o aplicativo estático
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publicacao.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Monta a pasta do site só com os arquivos do aplicativo
+        run: |
+          mkdir -p _site/engine _site/vendor
+          cp index.html styles.css app.js i18n.js voice.js prefs.js \
+             frases.js manifest.webmanifest service-worker.js _site/
+          cp -r i18n icons _site/
+          cp -r engine/pkg _site/engine/
+          cp -r vendor/mediapipe _site/vendor/
+          touch _site/.nojekyll
+          find _site -type f | sort
+
+      - name: Configura o GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Envia o artefato do site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Publica
+        id: publicacao
+        uses: actions/deploy-pages@v4

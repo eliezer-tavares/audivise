@@ -25,6 +25,7 @@ const repeatBtn = document.getElementById('repeatBtn');
 const cameraBtn = document.getElementById('cameraBtn');
 const aboutBtn = document.getElementById('aboutBtn');
 const settingsBtn = document.getElementById('settingsBtn');
+const installBtn = document.getElementById('installBtn');
 const statusText = document.getElementById('statusText');
 const engineStatus = document.getElementById('engineStatus');
 const deviceInfo = document.getElementById('deviceInfo');
@@ -441,6 +442,28 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
         navigator.serviceWorker.register('./service-worker.js');
     } catch (e) { /* sem PWA: o app continua funcionando */ }
 }
+
+// Botão de instalar: aparece só quando o navegador oferece a instalação.
+// O anúncio para leitor de telas vai pela região aria-live do status do
+// motor, sem interromper a orientação falada.
+let promptInstalacao = null;
+window.addEventListener('beforeinstallprompt', (evento) => {
+    evento.preventDefault();
+    promptInstalacao = evento;
+    installBtn.hidden = false;
+    engineStatus.textContent = i18n.t('buttons.install');
+});
+installBtn.addEventListener('click', async () => {
+    if (!promptInstalacao) return;
+    promptInstalacao.prompt();
+    await promptInstalacao.userChoice;
+    promptInstalacao = null;
+    installBtn.hidden = true;
+});
+window.addEventListener('appinstalled', () => {
+    promptInstalacao = null;
+    installBtn.hidden = true;
+});
 
 // ============================ GANCHO DE TESTES ============================
 // Expõe funções internas apenas para a suíte automatizada (Playwright).

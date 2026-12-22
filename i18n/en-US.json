@@ -30,7 +30,8 @@
     "about": "About Audivise",
     "settings": "Language & Voice",
     "close": "Close",
-    "ok": "Got it"
+    "ok": "Got it",
+    "install": "Install Audivise on this device"
   },
   "aria": {
     "start": "Start or stop the framing assistant",

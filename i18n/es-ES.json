@@ -30,7 +30,8 @@
     "about": "Acerca de Audivise",
     "settings": "Idioma y Voz",
     "close": "Cerrar",
-    "ok": "Entendido"
+    "ok": "Entendido",
+    "install": "Instalar Audivise en este dispositivo"
   },
   "aria": {
     "start": "Iniciar o detener el asistente de encuadre",

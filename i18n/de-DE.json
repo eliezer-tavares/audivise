@@ -30,7 +30,8 @@
     "about": "Über Audivise",
     "settings": "Sprache & Stimme",
     "close": "Schließen",
-    "ok": "Verstanden"
+    "ok": "Verstanden",
+    "install": "Audivise auf diesem Gerät installieren"
   },
   "aria": {
     "start": "Bildausschnitt-Assistent starten oder stoppen",

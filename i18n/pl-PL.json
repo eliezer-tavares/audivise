@@ -30,7 +30,8 @@
     "about": "O Audivise",
     "settings": "Język i głos",
     "close": "Zamknij",
-    "ok": "Rozumiem"
+    "ok": "Rozumiem",
+    "install": "Zainstaluj Audivise na tym urządzeniu"
   },
   "aria": {
     "start": "Uruchom lub zatrzymaj asystenta kadrowania",

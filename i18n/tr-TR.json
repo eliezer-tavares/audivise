@@ -30,7 +30,8 @@
     "about": "Audivise Hakkında",
     "settings": "Dil ve Ses",
     "close": "Kapat",
-    "ok": "Anladım"
+    "ok": "Anladım",
+    "install": "Audivise'yi bu cihaza yükle"
   },
   "aria": {
     "start": "Çerçeveleme asistanını başlat veya durdur",

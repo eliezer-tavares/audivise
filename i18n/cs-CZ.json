@@ -30,7 +30,8 @@
     "about": "O aplikaci Audivise",
     "settings": "Jazyk a hlas",
     "close": "Zavřít",
-    "ok": "Rozumím"
+    "ok": "Rozumím",
+    "install": "Nainstalovat Audivise do tohoto zařízení"
   },
   "aria": {
     "start": "Spustit nebo zastavit asistenta rámování",

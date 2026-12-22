@@ -30,7 +30,8 @@
     "about": "Audivise 정보",
     "settings": "언어 및 음성",
     "close": "닫기",
-    "ok": "알겠습니다"
+    "ok": "알겠습니다",
+    "install": "이 기기에 Audivise 설치"
   },
   "aria": {
     "start": "프레이밍 어시스턴트 시작 또는 중지",

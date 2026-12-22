@@ -30,7 +30,8 @@
     "about": "Sobre o Audivise",
     "settings": "Idioma e Voz",
     "close": "Fechar",
-    "ok": "Entendi"
+    "ok": "Entendi",
+    "install": "Instalar o Audivise neste aparelho"
   },
   "aria": {
     "start": "Iniciar ou parar o assistente de enquadramento",

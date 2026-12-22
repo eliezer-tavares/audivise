@@ -30,7 +30,8 @@
     "about": "Over Audivise",
     "settings": "Taal en stem",
     "close": "Sluiten",
-    "ok": "Begrepen"
+    "ok": "Begrepen",
+    "install": "Audivise op dit apparaat installeren"
   },
   "aria": {
     "start": "De kadreringsassistent starten of stoppen",

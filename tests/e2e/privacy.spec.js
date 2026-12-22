@@ -26,7 +26,7 @@ test.describe('privacidade: zero requisições externas', () => {
         });
 
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
 
         // Fluxo completo sob vigilância:
         await page.getByRole('button', { name: /Iniciar Assistente/ }).click();
@@ -51,7 +51,7 @@ test.describe('privacidade: zero requisições externas', () => {
 
     test('o service worker só cacheia a origem local', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         // O registro do SW é assíncrono; aguarda existir:
         const registrado = await page.evaluate(async () => {
             for (let i = 0; i < 40; i++) {

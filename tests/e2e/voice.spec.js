@@ -54,7 +54,7 @@ test.describe('sistema sem vozes instaladas', () => {
 
     test('primeiro uso sem voz → aviso de instalação (uma vez por idioma)', async ({ page }) => {
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         await expect(page.locator('#voiceInstallDialog')).toBeVisible({
             timeout: 10_000,
         });
@@ -65,7 +65,7 @@ test.describe('sistema sem vozes instaladas', () => {
         await page.locator('#voiceOkBtn').click();
         await expect(page.locator('#voiceInstallDialog')).not.toBeVisible();
         await page.reload();
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         await page.waitForTimeout(3_000);
         await expect(page.locator('#voiceInstallDialog')).not.toBeVisible();
     });
@@ -103,7 +103,7 @@ test.describe('sistema sem vozes instaladas', () => {
             ];
         });
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         await page.getByRole('button', { name: /Idioma e Voz/ }).click();
 
         // pt-BR (padrão herdado da interface): só Luciana
@@ -148,7 +148,7 @@ test.describe('sistema com voz instalada', () => {
             };
         });
         await page.goto('/');
-        await expect(page.locator('#engineStatus')).toContainText('1.0.0');
+        await expect(page.locator('#engineStatus')).toContainText('1.1.0');
         await page.waitForTimeout(3_200);
         await expect(page.locator('#voiceInstallDialog')).not.toBeVisible();
 

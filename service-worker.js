@@ -13,7 +13,7 @@
 // arquivos locais deste pacote e nunca contata rede externa alguma:
 // nenhuma busca sai da origem local.
 
-const CACHE = 'audivise-1.0.0';
+const CACHE = 'audivise-1.1.0';
 
 const ARQUIVOS = [
     './',
@@ -23,6 +23,7 @@ const ARQUIVOS = [
     './i18n.js',
     './voice.js',
     './prefs.js',
+    './frases.js',
     './manifest.webmanifest',
     // Motor de decisão (Rust → WebAssembly)
     './engine/pkg/audivise_engine.js',

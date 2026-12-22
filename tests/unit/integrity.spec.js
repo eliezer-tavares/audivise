@@ -17,7 +17,7 @@
 //      da edição acadêmica nos arquivos do produto. A documentação de
 //      arquitetura em docs/ e o CHANGELOG podem citar a era 2.x futura
 //      (ADR-001 a ADR-014): ali 2.0 é roadmap decidido, não numeração
-//      herdada, e a versão oficial continua travada em 1.0.0 abaixo.
+//      herdada, e a versão oficial continua travada em 1.1.0 abaixo.
 // Qualquer commit que viole um destes invariantes falha o CI.
 
 import { describe, it, expect } from 'vitest';
@@ -108,19 +108,19 @@ describe('integridade do projeto (atribuição, versão e cabeçalhos)', () => {
         expect(culpados, `versão 2.0 encontrada em: ${culpados}`).toEqual([]);
     });
 
-    it('a versão oficial é 1.0.0 nos pontos de verdade', () => {
+    it('a versão oficial é 1.1.0 nos pontos de verdade', () => {
         const cargo = readFileSync(join(RAIZ, 'engine', 'Cargo.toml'), 'utf-8');
-        expect(cargo).toMatch(/^version\s*=\s*"1\.0\.0"/m);
+        expect(cargo).toMatch(/^version\s*=\s*"1\.1\.0"/m);
 
         const pkg = JSON.parse(readFileSync(join(RAIZ, 'package.json'), 'utf-8'));
-        expect(pkg.version).toBe('1.0.0');
+        expect(pkg.version).toBe('1.1.0');
 
         const motor = readFileSync(join(RAIZ, 'engine', 'src', 'lib.rs'), 'utf-8');
-        expect(motor).toContain('"1.0.0"');
+        expect(motor).toContain('"1.1.0"');
 
         const manifesto = JSON.parse(
             readFileSync(join(RAIZ, 'manifest.webmanifest'), 'utf-8'));
-        expect(manifesto.version).toBe('1.0.0');
+        expect(manifesto.version).toBe('1.1.0');
     });
 
     it('a atribuição obrigatória está presente nos pontos de verdade', () => {

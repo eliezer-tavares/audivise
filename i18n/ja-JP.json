@@ -30,7 +30,8 @@
     "about": "Audivise について",
     "settings": "言語と音声",
     "close": "閉じる",
-    "ok": "わかりました"
+    "ok": "わかりました",
+    "install": "このデバイスに Audivise をインストール"
   },
   "aria": {
     "start": "フレーミングアシスタントを開始または停止します",

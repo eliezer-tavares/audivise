@@ -30,7 +30,8 @@
     "about": "Az Audivise névjegye",
     "settings": "Nyelv és hang",
     "close": "Bezárás",
-    "ok": "Értem"
+    "ok": "Értem",
+    "install": "Az Audivise telepítése erre az eszközre"
   },
   "aria": {
     "start": "A keretezési asszisztens indítása vagy leállítása",
