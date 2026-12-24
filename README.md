@@ -1,5 +1,8 @@
 # Audivise 1.1 — Assistente de Enquadramento 100% Local
 
+![Audivise — guia por voz para enquadrar o rosto em videoconferência / voice guide to frame your face in video calls](docs/assets/audivise-banner.jpg)
+
+
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![CI](https://github.com/eliezer-tavares/audivise/actions/workflows/ci.yml/badge.svg)](https://github.com/eliezer-tavares/audivise/actions/workflows/ci.yml)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--2577--8635-brightgreen)](https://orcid.org/0009-0007-2577-8635)
