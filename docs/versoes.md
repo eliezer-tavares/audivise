@@ -336,3 +336,28 @@ Destino de cada item:
 **Legado:** o código Python do Eliezer Studio v0.1 em `legacy/eliezer-studio-v0.1/`
 fica congelado como referência (sem Rust/WASM, por decisão do autor —
 [ADR-007](adr/ADR-007-legado-python-sem-wasm.md)) e não recebe novas versões.
+
+
+---
+
+## Roadmap fechado em 24 de dezembro de 2026 (ADRs 015 a 021)
+
+Decisão de Eliezer: desenvolver a 2.0 documentando todas as decisões de
+arquitetura e registrando o que será feito até a 3.0, uma versão de cada
+vez. Nada do já combinado é retirado; recursos só são acrescentados, e as
+provas formais em Lean 4 são preservadas e mantidas no CI (ADR-021).
+
+- 2.0: gravar tela, webcam e microfone com anúncio de cada ação,
+  enquadramento preservado, sete idiomas (português, inglês, espanhol,
+  francês, italiano, alemão e holandês) na interface e nos anúncios, voz
+  só onde houver suporte real. Fatiada em marcos verificáveis (ADR-020).
+- 2.1: transmissão ao vivo com chave no cofre do sistema (ADR-017).
+- 2.2: cenas e fontes completas.
+- 2.3: edição básica acessível.
+- 2.4: mais dez idiomas, incluindo RTL.
+- 2.5: Linux.
+- 2.6: comandos de voz nos idiomas com suporte real.
+- 2.7: automação e atalhos globais anunciáveis.
+- 2.8: desempenho e arquivos de referência de captura.
+- 2.9: os 27 idiomas completos na interface e nos anúncios.
+- 3.0: macOS e plugins acessíveis.
