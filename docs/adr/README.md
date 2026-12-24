@@ -22,6 +22,14 @@ simplificado (Contexto → Decisão → Consequências → Alternativas). A part
 | [ADR-013](ADR-013-preservacao-recursos-1-0.md) | Preservação integral dos recursos do 1.0 | Aceito |
 | [ADR-014](ADR-014-distribuicao-1-1-pages-pwa.md) | Distribuição da linha 1.x: versão intermediária 1.1.0 via GitHub Pages e PWA instalável | Aceito |
 
+| [ADR-015](ADR-015-idiomas-escalonados.md) | Idiomas escalonados: sete na 2.0, 27 na 2.9 | Aceito |
+| [ADR-016](ADR-016-ffmpeg-subprocesso.md) | FFmpeg como subprocesso | Aceito |
+| [ADR-017](ADR-017-segredos-cofre-sistema.md) | Segredos no cofre do sistema | Aceito |
+| [ADR-018](ADR-018-distribuicao-assinatura.md) | Distribuição, assinatura e atualização | Aceito |
+| [ADR-019](ADR-019-testes-por-camada-cadencia-marco.md) | Testes por camada e cadência por marco | Aceito |
+| [ADR-020](ADR-020-marcos-2-0-roadmap-3-0.md) | Marcos da 2.0 e roadmap até a 3.0 | Aceito |
+| [ADR-021](ADR-021-nada-e-retirado-lean4.md) | Nada é retirado: preservação integral e Lean 4 no CI | Aceito |
+
 **Como propor uma nova decisão:** abra um issue com o rascunho do ADR (numeração
 seguinte), discuta com o mantenedor e, aceito, o ADR entra aqui e o `versões.md` é
 atualizado se afetar o roadmap.

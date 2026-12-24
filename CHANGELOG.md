@@ -4,6 +4,17 @@ Todas as mudanças notáveis deste projeto são documentadas aqui.
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
 e o versionamento segue [Semântica de Versão](https://semver.org/lang/pt-BR/).
 
+## [Não lançado] — 2.0 em desenvolvimento
+
+### Adicionado
+
+- Marco 1 do estúdio 2.0 em `studio/`: núcleo de gravação anunciável com
+  fontes tela, webcam e microfone, enquadramento preservado e sete idiomas,
+  com testes. ADRs 015 a 021 registram idiomas escalonados, FFmpeg como
+  subprocesso, segredos no cofre, distribuição, testes por camada, marcos
+  da 2.0 com roadmap até a 3.0 e a regra de que nada é retirado, com as
+  provas formais em Lean 4 preservadas no CI. A 1.1.0 no ar não muda.
+
 ## [1.1.0] — 2026-12-21
 
 Versão intermediária de acesso entre a 1.0 e a era 2.x, decidida no
