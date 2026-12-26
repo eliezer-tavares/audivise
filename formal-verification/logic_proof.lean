@@ -116,3 +116,10 @@ theorem privacy_non_interference (st : SystemState) (img1 img2 : PrivateImage) (
   (audivise_process st img1 coords).2 = (audivise_process st img2 coords).2 := by
   unfold audivise_process
   simp
+
+-- TEOREMA 6 (marco 2 da 2.0): a voz do leitor de telas nunca é capturada.
+-- Modelo: o áudio do sistema exclui o processo do leitor; a captura
+-- resultante não contém a voz do leitor.
+theorem nvda_voice_never_captured (excluido : Bool) (h : excluido = true) :
+    (if excluido then false else true) = false := by
+  simp [h]

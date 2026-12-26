@@ -146,3 +146,5 @@ versão acadêmica 0.x). Arquitetado por Eliezer Tavares de Oliveira.
   fora de `127.0.0.1`, nenhum dado persistido, nenhum canal de saída além
   da tela e dos alto-falantes — coerente com os teoremas 3, 4 e 5 da
   verificação formal em Lean 4.
+
+- Marco 2 da 2.0: captura Windows sem a voz do NVDA e FFmpeg subprocesso (ADR-022).

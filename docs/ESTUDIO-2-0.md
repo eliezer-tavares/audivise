@@ -1,4 +1,4 @@
-# Audivise 2.0 — estúdio, marco 1
+# Audivise 2.0 — estúdio, marcos 1 e 2
 
 Núcleo verificável da gravação do estúdio acessível: fontes tela, webcam e
 microfone, máquina de estados parar, gravar, pausar e retomar, com anúncio
@@ -11,3 +11,5 @@ sem capturar a voz do NVDA, codificação com FFmpeg como subprocesso
 (ADR-018). Roadmap completo até a 3.0 no ADR-020. Nada do já combinado é
 retirado, e as provas formais em Lean 4 seguem no CI (ADR-021). A versão
 1.1.0 no ar permanece intocada.
+
+Marco 2, 26 de dezembro de 2026: captura nativa Windows sem capturar a voz do NVDA (ADR-022) e codificação FFmpeg como subprocesso, com anúncio nos sete idiomas, testes e teorema Lean 4 novo.

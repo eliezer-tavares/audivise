@@ -40,3 +40,32 @@ describe("audivise estúdio marco 1: gravação anunciável", () => {
     }
   });
 });
+
+import { criarCaptura, planoCapturaWindows, vozLeitorExcluida } from "../../studio/captura.js";
+import { argumentosFfmpeg, criarCodificador } from "../../studio/ffmpeg.js";
+
+describe("audivise estúdio marco 2: captura Windows e FFmpeg", () => {
+  it("plano exclui o processo do NVDA do áudio do sistema", () => {
+    const plano = planoCapturaWindows();
+    expect(plano.video.api).toBe("Windows Graphics Capture");
+    expect(plano.audioSistema.modo).toBe("excluir processo");
+    expect(plano.audioSistema.excluirProcessos).toEqual(["nvda.exe"]);
+    expect(vozLeitorExcluida(plano)).toBe(true);
+  });
+  it("captura prepara, inicia e para anunciando", () => {
+    const c = criarCaptura();
+    expect(c.preparar().ok).toBe(true); c.iniciar(); c.parar();
+    expect(c.anuncios.historico().map(a => a.chave)).toEqual(["capturaPreparada","capturaIniciada","capturaParada"]);
+  });
+  it("FFmpeg subprocesso H.264 e AAC com saída MP4", () => {
+    const args = argumentosFfmpeg({ saida: "aula.mp4" });
+    expect(args).toContain("libx264"); expect(args).toContain("aac"); expect(args.at(-1)).toBe("aula.mp4");
+  });
+  it("codificação anuncia início, conclusão e erro", async () => {
+    const ok = criarCodificador({ executar: async () => ({ codigo: 0 }) });
+    expect((await ok.codificar()).ok).toBe(true);
+    const erro = criarCodificador({ executar: async () => ({ codigo: 1 }) });
+    expect((await erro.codificar()).ok).toBe(false);
+    expect(erro.anuncios.ultimo().chave).toBe("codificacaoErro");
+  });
+});
