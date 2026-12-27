@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audivise Estúdio</title>
+<link rel="stylesheet" href="estudio.css">
+</head>
+<body>
+<a class="pular" href="#gravacao" data-i18n="pular">Pular para os controles de gravação</a>
+<header>
+  <h1 id="titulo" tabindex="-1">Audivise Estúdio</h1>
+  <p data-i18n="descricao">Estúdio acessível de gravação. Cada ação é anunciada para o leitor de telas.</p>
+</header>
+<main>
+  <section aria-labelledby="titulo-idioma">
+    <h2 id="titulo-idioma" data-i18n="idiomaTitulo">Idioma</h2>
+    <label for="idioma" data-i18n="idiomaRotulo">Idioma da interface e dos anúncios</label>
+    <select id="idioma" aria-describedby="idioma-ajuda">
+      <option value="pt-BR">Português</option>
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="it">Italiano</option>
+      <option value="de">Deutsch</option>
+      <option value="nl">Nederlands</option>
+    </select>
+    <p id="idioma-ajuda" data-i18n="idiomaAjuda">Sete idiomas neste marco. A troca é anunciada no novo idioma.</p>
+  </section>
+
+  <section aria-labelledby="titulo-fontes">
+    <h2 id="titulo-fontes" data-i18n="fontesTitulo">Fontes</h2>
+    <fieldset>
+      <legend data-i18n="fontesLegenda">Fontes da gravação</legend>
+      <div>
+        <input type="checkbox" id="fonte-tela" checked aria-describedby="atalho-tela">
+        <label for="fonte-tela" data-i18n="fonteTela">Tela</label>
+        <span id="atalho-tela">Ctrl+Shift+1</span>
+      </div>
+      <div>
+        <input type="checkbox" id="fonte-webcam" checked aria-describedby="atalho-webcam">
+        <label for="fonte-webcam" data-i18n="fonteWebcam">Webcam, com enquadramento assistido preservado</label>
+        <span id="atalho-webcam">Ctrl+Shift+2</span>
+      </div>
+      <div>
+        <input type="checkbox" id="fonte-microfone" checked aria-describedby="atalho-microfone">
+        <label for="fonte-microfone" data-i18n="fonteMicrofone">Microfone</label>
+        <span id="atalho-microfone">Ctrl+Shift+3</span>
+      </div>
+    </fieldset>
+    <p data-i18n="nvdaNota">O áudio do sistema exclui o processo do NVDA: a voz do leitor de telas nunca entra na gravação.</p>
+  </section>
+
+  <section id="gravacao" aria-labelledby="titulo-gravacao">
+    <h2 id="titulo-gravacao" data-i18n="gravacaoTitulo">Gravação</h2>
+    <p><span data-i18n="estadoRotulo">Estado atual</span>: <strong id="estado">parado</strong></p>
+    <button type="button" id="iniciar" aria-describedby="atalho-iniciar" data-i18n="iniciar">Iniciar gravação</button>
+    <span id="atalho-iniciar">F11</span>
+    <button type="button" id="pausar" aria-describedby="atalho-pausar" data-i18n="pausar">Pausar gravação</button>
+    <span id="atalho-pausar">Ctrl+Shift+P</span>
+    <button type="button" id="retomar" aria-describedby="atalho-retomar" data-i18n="retomar">Retomar gravação</button>
+    <span id="atalho-retomar">Ctrl+Shift+P</span>
+    <button type="button" id="parar" aria-describedby="atalho-parar" data-i18n="parar">Parar gravação</button>
+    <span id="atalho-parar">F11</span>
+  </section>
+
+  <section aria-labelledby="titulo-atalhos">
+    <h2 id="titulo-atalhos" data-i18n="atalhosTitulo">Atalhos de teclado</h2>
+    <ul>
+      <li>F11: <span data-i18n="atalhoF11">iniciar ou parar a gravação</span></li>
+      <li>Ctrl+Shift+P: <span data-i18n="atalhoPausa">pausar ou retomar</span></li>
+      <li>Ctrl+Shift+E: <span data-i18n="atalhoEstado">anunciar o estado atual</span></li>
+      <li>Ctrl+Shift+1, 2, 3: <span data-i18n="atalhoFontes">ativar ou desativar tela, webcam e microfone</span></li>
+    </ul>
+  </section>
+</main>
+<div id="anuncios" aria-live="polite" aria-atomic="true"></div>
+<div id="alertas" role="alert" aria-live="assertive" aria-atomic="true"></div>
+<script type="module" src="estudio.js"></script>
+</body>
+</html>

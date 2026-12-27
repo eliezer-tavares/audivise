@@ -34,3 +34,7 @@ elan-init.sh
 
 # Artefatos locais do cargo na raiz
 target/
+
+# Shell Tauri (marco 3): artefatos e esquemas gerados
+src-tauri/target/
+src-tauri/gen/

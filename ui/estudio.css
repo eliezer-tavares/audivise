@@ -1,0 +1,37 @@
+/* Audivise Estúdio: alto contraste escuro padrão, foco amarelo
+   reforçado herdado da linha 1.x (ADR-004, docs/ACESSIBILIDADE.md). */
+:root { color-scheme: dark; }
+body {
+  background: #000000; color: #ffffff;
+  font-family: system-ui, sans-serif; line-height: 1.6;
+  margin: 0 auto; max-width: 60rem; padding: 1rem;
+}
+a { color: #ffd700; }
+.pular { display: inline-block; margin-bottom: 1rem; }
+button, select, input { font: inherit; }
+button {
+  background: #1a1a1a; color: #ffffff;
+  border: 2px solid #ffd700; border-radius: 0.4rem;
+  padding: 0.6rem 1rem; margin: 0.3rem 0.3rem 0.3rem 0;
+  cursor: pointer;
+}
+select {
+  background: #1a1a1a; color: #ffffff;
+  border: 2px solid #ffffff; border-radius: 0.4rem; padding: 0.4rem;
+}
+:focus-visible { outline: 4px solid #ffd700; outline-offset: 3px; }
+fieldset { border: 2px solid #ffffff; border-radius: 0.4rem; }
+#anuncios, #alertas {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none; animation: none; }
+}
+@media (prefers-color-scheme: light) {
+  body { background: #ffffff; color: #000000; }
+  a { color: #0000cc; }
+  button, select { background: #ffffff; color: #000000; border-color: #000000; }
+  fieldset { border-color: #000000; }
+  :focus-visible { outline-color: #0000cc; }
+}

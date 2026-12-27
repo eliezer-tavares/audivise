@@ -29,6 +29,8 @@ simplificado (Contexto → Decisão → Consequências → Alternativas). A part
 | [ADR-019](ADR-019-testes-por-camada-cadencia-marco.md) | Testes por camada e cadência por marco | Aceito |
 | [ADR-020](ADR-020-marcos-2-0-roadmap-3-0.md) | Marcos da 2.0 e roadmap até a 3.0 | Aceito |
 | [ADR-021](ADR-021-nada-e-retirado-lean4.md) | Nada é retirado: preservação integral e Lean 4 no CI | Aceito |
+| [ADR-022](ADR-022-captura-windows-sem-nvda.md) | Captura nativa Windows sem a voz do NVDA | Aceito |
+| [ADR-023](ADR-023-interface-tauri-prova-nvda.md) | Interface Tauri e prova com NVDA em hardware Windows | Aceito |
 
 **Como propor uma nova decisão:** abra um issue com o rascunho do ADR (numeração
 seguinte), discuta com o mantenedor e, aceito, o ADR entra aqui e o `versões.md` é

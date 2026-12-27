@@ -14,6 +14,16 @@ e o versionamento segue [Semântica de Versão](https://semver.org/lang/pt-BR/).
   subprocesso, segredos no cofre, distribuição, testes por camada, marcos
   da 2.0 com roadmap até a 3.0 e a regra de que nada é retirado, com as
   provas formais em Lean 4 preservadas no CI. A 1.1.0 no ar não muda.
+- Marco 2 do estúdio 2.0: captura nativa Windows sem capturar a voz do
+  NVDA e codificação FFmpeg como subprocesso, com anúncio nos sete
+  idiomas, testes e o sexto teorema em Lean 4 (ADR-022).
+- Marco 3 do estúdio 2.0: interface Tauri 2 em `ui/` e `src-tauri/`,
+  contrato verificável em `studio/interface.js`, atalhos de teclado,
+  anúncio de cada ação nos sete idiomas, testes unitários e de ponta
+  a ponta com axe-core, job de CI em Windows para a shell, sétimo
+  teorema em Lean 4 e checklist manual NVDA/Windows com 12 passos em
+  `docs/CHECKLIST-NVDA-WINDOWS.md` (ADR-023). Sem release e sem
+  instalador neste marco; a 1.1.0 no ar não muda.
 
 ## [1.1.0] — 2026-12-21
 
@@ -147,4 +157,3 @@ versão acadêmica 0.x). Arquitetado por Eliezer Tavares de Oliveira.
   da tela e dos alto-falantes — coerente com os teoremas 3, 4 e 5 da
   verificação formal em Lean 4.
 
-- Marco 2 da 2.0: captura Windows sem a voz do NVDA e FFmpeg subprocesso (ADR-022).

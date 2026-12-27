@@ -36,7 +36,7 @@ describe("audivise estúdio marco 1: gravação anunciável", () => {
     const chaves = Object.keys(MENSAGENS["pt-BR"]);
     for (const idioma of IDIOMAS_ESTUDIO) {
       expect(Object.keys(MENSAGENS[idioma]).sort()).toEqual([...chaves].sort());
-      for (const chave of chaves) expect(traduzir(idioma, chave, { fonte: "tela", acao: "pausar" })).not.toContain("{");
+      for (const chave of chaves) expect(traduzir(idioma, chave, { fonte: "tela", acao: "pausar", estado: "parado", idioma: "en" })).not.toContain("{");
     }
   });
 });

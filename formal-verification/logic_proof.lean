@@ -123,3 +123,20 @@ theorem privacy_non_interference (st : SystemState) (img1 img2 : PrivateImage) (
 theorem nvda_voice_never_captured (excluido : Bool) (h : excluido = true) :
     (if excluido then false else true) = false := by
   simp [h]
+
+-- TEOREMA 7 (marco 3 da 2.0): erro sempre interrompe o leitor de telas.
+-- Modelo: a prioridade do anúncio é assertive quando há erro e polite
+-- nos demais casos (ADR-006, ADR-023); logo, erro nunca é anúncio educado.
+inductive PrioridadeAnuncio
+  | Polite
+  | Assertive
+  deriving Repr, BEq
+
+def prioridade_anuncio (erro : Bool) : PrioridadeAnuncio :=
+  if erro then PrioridadeAnuncio.Assertive else PrioridadeAnuncio.Polite
+
+theorem erro_sempre_assertivo :
+    prioridade_anuncio true = PrioridadeAnuncio.Assertive := rfl
+
+theorem sem_erro_e_polite :
+    prioridade_anuncio false = PrioridadeAnuncio.Polite := rfl

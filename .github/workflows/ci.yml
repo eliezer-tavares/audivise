@@ -195,3 +195,21 @@ jobs:
         working-directory: formal-verification
         # O lakefile não tem dependências externas: o build é autossuficiente.
         run: lake build
+
+  # ======== 6. Shell Tauri — compila e testa no Windows ========
+  shell-tauri-windows:
+    name: Tauri — shell compila e testa (Windows)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Instala o Rust estável
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache do Cargo da shell
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Testes do núcleo da shell (marco 3)
+        run: cargo test --manifest-path src-tauri/Cargo.toml --lib
