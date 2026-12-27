@@ -1,0 +1,1 @@
+{"$schema":"../gen/schemas/desktop-schema.json","description":"Permissões mínimas da janela principal do estúdio","identifier":"default","permissions":["core:default"],"windows":["main"]}

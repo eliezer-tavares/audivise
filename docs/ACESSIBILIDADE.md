@@ -33,6 +33,9 @@
 | Ctrl+Shift+A | Configurar áudio (dispositivos) | Diálogo anunciado como "Configuração de Áudio" |
 | Tab/Setas | Navegação entre painéis e controles | Nome + descrição + estado de cada controle |
 | Ctrl+Shift+R | Repetir última orientação (Framing Assistido, herança do 1.0) | Repete a última orientação falada |
+| Ctrl+Shift+P | Pausar ou retomar a gravação (marco 3 da 2.0) | "Gravação pausada." / "Gravação retomada." |
+| Ctrl+Shift+E | Anunciar o estado atual (marco 3 da 2.0) | "Estado atual: gravando." |
+| Ctrl+Shift+1, 2, 3 | Ativar ou desativar tela, webcam e microfone (marco 3 da 2.0) | "Fonte ativada: tela." |
 
 Novos atalhos por versão entram neste mapa e são anunciados no guia inicial falado.
 
