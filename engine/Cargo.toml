@@ -29,7 +29,7 @@ wasm-bindgen = "0.2"
 # wasm-bindgen-test usa numeracao propria (linha 0.3.x): a versao 0.3.80
 # exige exatamente a wasm-bindgen 0.2.130 e fala o mesmo protocolo do
 # runner 0.2.130 instalado no CI (via wasm-bindgen-test-shared 0.2.130).
-wasm-bindgen-test = "=0.3.80"
+wasm-bindgen-test = "=0.3.81"
 [profile.release]
 opt-level = "s"
 lto = true
