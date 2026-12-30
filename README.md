@@ -390,3 +390,18 @@ original: Rust stable 1.99, wasm-bindgen 0.2.130.
 Este projeto está licenciado sob a **GNU General Public License v3.0**.
 Veja o arquivo [LICENSE](LICENSE) para o texto completo e o aviso de
 direitos autorais.
+
+## Patrocínio
+
+Se este projeto ajuda você, considere apoiar o desenvolvimento:
+
+- GitHub Sponsors: https://github.com/sponsors/eliezer-tavares
+- Pix: pix@eliezertavaresdeoliveira.com
+
+
+## Sponsorship
+
+If this project helps you, consider supporting its development:
+
+- GitHub Sponsors: https://github.com/sponsors/eliezer-tavares
+- Pix: pix@eliezertavaresdeoliveira.com
